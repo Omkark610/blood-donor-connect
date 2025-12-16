@@ -1,3 +1,4 @@
+"use client";
 import { connectDB } from "@/lib/db";
 import Donor from "@/lib/models/Donor";
 
